@@ -9,6 +9,7 @@ take the json string bellow for example:
 
 
 1. create a object: 
+
    `bool bOk = false;`
    `jsonparse parse(strJson, bOk);`
    `if (!bOk){`
@@ -17,6 +18,7 @@ take the json string bellow for example:
    `}`
 
 2. get the "name", "age", and other fields:
+
   `string name;`
   `int64_t age;`
   `bOk = parse.GetString("name", name);`
@@ -25,6 +27,7 @@ take the json string bellow for example:
   `if (bOk) cout << "age:\t" << age << endl; else cout << "parse \"age\" error!" << endl;`
 
 3. get outer the array "phones":
+
    `vector<string> vePhones;`
    `bOk = parse.GetStringArray("phones", vePhones);`
    
@@ -35,6 +38,7 @@ take the json string bellow for example:
    `bOk = parse.GetString(jsonparse::MakeKeys("phones","2"), elm2);`
 
 4. get inner array "phones":
+
    `first, you need to know how many friends "swift" has:`
    `int64_t iFrds = 0;`
    `parse.GetInt("age", iFrds);`
@@ -48,6 +52,7 @@ take the json string bellow for example:
   `}`
    
 5. how to get the phone "+8613311111111" and "+8613622222222"? 
+
    `string phone111, phone222;`
    `parse.GetStringArray(jsonparse::MakeKeys("friends", "0", "phones", "0"), phone111);`
    `parse.GetStringArray(jsonparse::MakeKeys("friends", "1", "phones", "1"), phone222);`
