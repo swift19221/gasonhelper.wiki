@@ -5,8 +5,7 @@ It is easy to use!
 
 take the json string bellow for example:
 
-string strJson = R"({"name":"swift", "age":35, "sex":"male", "phones":    ["+8613011111111","+8613022222222","+8613033333333"])";
-strJson += R"(, "friends":[{"name":"mikel", "age":33, "sex":"male", "phones":["+8613311111111", "+8613322222222"]},{"name":"lili", "age":25, "sex":"female", "phones":["+8613611111111", "+8613622222222"]}]})";
+string strJson = R"({"name":"swift", "age":35, "sex":"male", "phones":    ["+8613011111111","+8613022222222","+8613033333333"], "friends":[{"name":"mikel", "age":33, "sex":"male", "phones":["+8613311111111", "+8613322222222"]},{"name":"lili", "age":25, "sex":"female", "phones":["+8613611111111", "+8613622222222"]}]})";
 
 
 1. create a object: 
